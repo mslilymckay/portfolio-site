@@ -1,376 +1,517 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Lily McKay | Transformation Architect</title>
-        <meta name="description" content="15+ years of bridging executive vision and employee reality, creating people-centric learning, change, and engagement programs through a UX lens." />
-        <link rel="icon" type="image/png" href="icon.png" />
-        
-        <!-- CDNs -->
-        <script>
-            const originalWarn = console.warn;
-            console.warn = function(...args) {
-                if (args[0] && typeof args[0] === 'string' && args[0].includes('cdn.tailwindcss.com')) return;
-                originalWarn.apply(console, args);
-            };
-        </script>
-        <script src="https://cdn.tailwindcss.com"></script>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-        
-        <!-- Style -->
-        <link rel="stylesheet" href="style.css" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lily Morin McKay | L&amp;D, Internal Comms &amp; AI Enablement Leader</title>
+    <meta
+      name="description"
+      content="Lily Morin McKay — L&amp;D, Internal Communications, and AI Enablement Leader with 15+ years scaling global learning, employee experience, and practical GenAI adoption."
+    />
+    <link rel="icon" type="image/png" href="icon.png" />
 
-        <!-- Open Graph / Facebook -->
-        <meta property="og:type" content="website" />
-        <meta property="og:title" content="Lily McKay | Transformation Architect" />
-        <meta property="og:description" content="15+ years of bridging executive vision and employee reality, creating people-centric learning, change, and engagement programs through a UX lens." />
-        <meta property="og:image" content="icon.png" />
+    <!-- CDNs -->
+    <script>
+      const originalWarn = console.warn;
+      console.warn = function (...args) {
+        if (args[0] && typeof args[0] === 'string' && args[0].includes('cdn.tailwindcss.com')) return;
+        originalWarn.apply(console, args);
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
-        <!-- Twitter -->
-        <meta property="twitter:card" content="summary" />
-        <meta property="twitter:title" content="Lily McKay | Transformation Architect" />
-        <meta property="twitter:description" content="15+ years of bridging executive vision and employee reality, creating people-centric learning, change, and engagement programs through a UX lens." />
-        <meta property="twitter:image" content="icon.png" />
-    </head>
-    
-    <body>
+    <!-- Style -->
+    <link rel="stylesheet" href="style.css?v=1.2.5" />
 
-    <!-- Static Header -->
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lily Morin McKay | L&amp;D, Internal Comms &amp; AI Enablement Leader" />
+    <meta
+      property="og:description"
+      content="15+ years scaling global Learning &amp; Development, Internal Communications, Employee Experience, and practical AI Enablement through human-centered UX design."
+    />
+    <meta property="og:image" content="icon.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary" />
+    <meta property="twitter:title" content="Lily Morin McKay | L&amp;D, Internal Comms &amp; AI Enablement Leader" />
+    <meta
+      property="twitter:description"
+      content="15+ years scaling global Learning &amp; Development, Internal Communications, Employee Experience, and practical AI Enablement through human-centered UX design."
+    />
+    <meta property="twitter:image" content="icon.png" />
+  </head>
+
+  <body>
+    <!-- Global Header -->
     <header id="global-header"></header>
-    <!-- Hero Section -->
-        <section id="hero" class="hero-gradient min-h-screen flex items-center justify-center text-white pt-20 px-6 relative">
-            <div class="max-w-4xl text-center">
-                <h2 class="text-pink-100 font-bold tracking-[0.2em] text-xs mb-6 uppercase opacity-70">The Transformation Architect</h2>
-                <h1 class="text-5xl md:text-8xl font-black mb-8 leading-tight tracking-tight">
-                    Modernizing Talent in the <span class="text-pink-200">Agentic Era.</span>
-                </h1>
-                <p class="text-lg md:text-2xl text-pink-50 mb-12 max-w-4xl mx-auto leading-relaxed font-light">
-                    15+ years of bridging executive vision and employee reality, creating people-centric learning, change, and engagement programs through a UX lens to drive AI adoption and leadership alignment.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center justify-center gap-8">
-                    <a href="#case-studies" class="w-64 inline-flex items-center justify-center bg-white text-pink-700 py-5 rounded-xl font-black text-sm uppercase tracking-widest hover:bg-pink-50 transition shadow-2xl">Case Studies</a>
-                    <a href="#contact" class="w-64 inline-flex items-center justify-center bg-white text-pink-700 py-5 rounded-xl font-black text-sm uppercase tracking-widest hover:bg-pink-50 transition shadow-2xl">Let's Connect</a>
-                </div>
-            </div>
-            <div class="hidden md:block absolute bottom-12 left-1/2 text-white/30 text-3xl bounce cursor-pointer">
-                <a href="#identity"><i class="fas fa-chevron-down text-pink-100"></i></a>
-            </div>
-        </section>
-    <!-- Identity Section (Flip Cards) -->
-        <section id="identity" class="py-32 bg-white px-6">
-            <div class="max-w-6xl mx-auto text-center mb-20 reveal">
-                <h2 class="text-pink-700 font-black text-xs uppercase tracking-[0.3em] mb-4">Core Pillars</h2>
-                <h3 class="text-4xl md:text-5xl font-black text-gray-800">Professional Identity</h3>
-            </div>
-            <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
-                <!-- Card 1 -->
-                <div class="flip-card" onclick="this.classList.toggle('active')">
-                    <div class="flip-card-inner">
-                        <div class="flip-card-front">
-                            <i class="fas fa-drafting-compass text-5xl mb-6"></i>
-                            <h4 class="text-center text-xl font-black uppercase tracking-tight">Transformation Architect</h4>
-                            <div class="absolute bottom-4 right-4 text-xs opacity-50"><i class="fas fa-arrows-rotate"></i></div>
-                        </div>
-                        <div class="flip-card-back">
-                            <p class="text-center font-medium leading-relaxed">Leading through high-stakes change (M&amp;A, global crises, rapid scaling) while maintaining psychological safety and business continuity.</p>
-                            <div class="absolute bottom-4 right-4 text-xs opacity-50"><i class="fas fa-arrows-rotate"></i></div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Card 2 -->
-                <div class="flip-card" onclick="this.classList.toggle('active')">
-                    <div class="flip-card-inner">
-                        <div class="flip-card-front">
-                            <i class="fas fa-layer-group text-5xl mb-6"></i>
-                            <h4 class="text-xl font-black uppercase tracking-tight">The UX/UI Lens</h4>
-                            <div class="absolute bottom-4 right-4 text-xs opacity-50"><i class="fas fa-arrows-rotate"></i></div>
-                        </div>
-                        <div class="flip-card-back">
-                            <p class="text-center font-medium leading-relaxed">Treating employee programs as products, focusing on user-centric design, information architecture, and digital experience.</p>
-                            <div class="absolute bottom-4 right-4 text-xs opacity-50"><i class="fas fa-arrows-rotate"></i></div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Card 3 -->
-                <div class="flip-card" onclick="this.classList.toggle('active')">
-                    <div class="flip-card-inner">
-                        <div class="flip-card-front">
-                            <i class="fas fa-chart-line text-5xl mb-6"></i>
-                            <h4 class="text-xl font-black uppercase tracking-tight">Data-Driven Builder</h4>
-                            <div class="absolute bottom-4 right-4 text-xs opacity-50"><i class="fas fa-arrows-rotate"></i></div>
-                        </div>
-                        <div class="flip-card-back">
-                            <p class="text-center font-medium leading-relaxed">Moving from gut feel and traditional practices to application-based enablement using listening loops, psychometrics, and hands-on workshops.</p>
-                            <div class="absolute bottom-4 right-4 text-xs opacity-50"><i class="fas fa-arrows-rotate"></i></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    <!-- Enablement -->
-        <section id="enablement" class="py-32 bg-gray-800 text-white px-6">
-            <div class="max-w-6xl mx-auto">
-                <div class="mb-20 reveal">
-                    <h2 class="text-pink-400 font-black text-xs uppercase tracking-[0.3em] mb-4">My Approach</h2>
-                    <h3 class="text-4xl md:text-5xl font-black mb-6">AI Enablement via OCM</h3>
-                    <p class="text-gray-400 max-w-2xl text-xl font-light">Organizational Change Management as the engine for workplace transformation.</p>
-                </div>
-                <div class="grid md:grid-cols-2 gap-16 items-start">
-                    <div class="space-y-6">
-                        <!-- Phase 1 -->
-                        <div id="step-container-1" class="border border-pink-700 bg-white/10 rounded-2xl overflow-hidden transition-all duration-300">
-                            <button onclick="showStep(1)" id="step-btn-1" class="w-full text-left p-6 flex justify-between items-center transition group">
-                                <div>
-                                    <h4 class="font-black text-xl group-hover:text-pink-300 uppercase tracking-tight">Phase 1: Predictive Empathy</h4>
-                                    <p class="text-gray-400 mt-1 text-sm">Listening loops and sentiment analysis before deployment.</p>
-                                </div>
-                            </button>
-                            <div id="mobile-desc-1" class="md:hidden p-6 border-t border-white/10 bg-white/[0.02] transition-all duration-300">
-                                <p class="text-gray-300 text-sm mb-4 leading-relaxed">"Identifying friction before it becomes resistance."</p>
-                                <ul class="space-y-2 text-pink-300 text-xs font-bold">
-                                    <li><i class="fas fa-check-circle mr-2"></i> Resistance and Sentiment Analysis</li>
-                                    <li><i class="fas fa-check-circle mr-2"></i> User-Centric Change Management</li>
-                                    <li><i class="fas fa-check-circle mr-2"></i> Persona Pain Point Mapping</li>
-                                </ul>
-                            </div>
-                        </div>
 
-                        <!-- Phase 2 -->
-                        <div id="step-container-2" class="border border-white/10 bg-white/5 rounded-2xl overflow-hidden transition-all duration-300 mt-6">
-                            <button onclick="showStep(2)" id="step-btn-2" class="w-full text-left p-6 flex justify-between items-center transition group">
-                                <div>
-                                    <h4 class="font-black text-xl group-hover:text-pink-300 uppercase tracking-tight">Phase 2: AI Augmented Enablement</h4>
-                                    <p class="text-gray-400 mt-1 text-sm">Generative AI to accelerate custom designs and drive engagement.</p>
-                                </div>
-                            </button>
-                            <div id="mobile-desc-2" class="md:hidden p-6 border-t border-white/10 bg-white/[0.02] transition-all duration-300 hidden"></div>
-                        </div>
-
-                        <!-- Phase 3 -->
-                        <div id="step-container-3" class="border border-white/10 bg-white/5 rounded-2xl overflow-hidden transition-all duration-300 mt-6">
-                            <button onclick="showStep(3)" id="step-btn-3" class="w-full text-left p-6 flex justify-between items-center transition group">
-                                <div>
-                                    <h4 class="font-black text-xl group-hover:text-pink-300 uppercase tracking-tight">Phase 3: Clear Results</h4>
-                                    <p class="text-gray-400 mt-1 text-sm">ROI, performance metrics, and continuous improvement.</p>
-                                </div>
-                            </button>
-                            <div id="mobile-desc-3" class="md:hidden p-6 border-t border-white/10 bg-white/[0.02] transition-all duration-300 hidden"></div>
-                        </div>
-                    </div>
-    <!-- Display Panel (Desktop) -->
-                    <div id="step-content" class="hidden md:flex bg-white/5 p-12 rounded-3xl border border-white/10 min-h-[500px] flex-col justify-center reveal">
-                        <div id="step-inner" class="transition-opacity duration-300">
-                            <!-- Step 1 Initial State -->
-                            <div class="bg-pink-700 w-16 h-16 rounded-full flex items-center justify-center mb-8 shadow-xl">
-                                <i class="fas fa-heart text-2xl text-white"></i>
-                            </div>
-                            <h4 class="text-4xl font-black mb-6 uppercase tracking-tight">Predictive Empathy</h4>
-                            <p class="text-xl text-gray-300 leading-relaxed mb-8 font-light italic">"Identifying friction before it becomes resistance."</p>
-                            <ul class="space-y-4 text-pink-300 font-bold text-lg">
-                                <li><i class="fas fa-check-circle mr-3"></i> Resistance and Sentiment Analysis</li>
-                                <li><i class="fas fa-check-circle mr-3"></i> User-Centric Change Management</li>
-                                <li><i class="fas fa-check-circle mr-3"></i> Persona Pain Point Mapping</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    <!-- Experience Timeline -->
-        <section id="experience" class="py-32 bg-white px-6">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-center mb-24 reveal">
-                    <h2 class="text-pink-700 font-black text-xs uppercase tracking-[0.3em] mb-4">My Journey</h2>
-                    <h3 class="text-4xl md:text-5xl font-black text-gray-800">Career and Impact</h3>
-                    <p class="text-gray-500 max-w-2xl mx-auto mt-6 text-lg md:text-xl font-light leading-relaxed">Helping organizations transform the way we work and connect, building foundational functions, scaling for growth, and driving strategic alignment.</p>
-                </div>
-                <div class="timeline-container">
-                    <div class="timeline-line"></div>
-                    <!-- Consulting -->
-                    <div class="relative mb-24 flex items-center justify-between w-full reveal">
-                        <div class="w-full md:w-[45%] timeline-item text-right pr-0 md:pr-12">
-                            <div class="timeline-card bg-[#f3f4f6] p-10 rounded-2xl border border-gray-100" onclick="toggleTimelineCard(this)">
-                                <span class="text-pink-700 font-black text-xs uppercase tracking-widest block mb-2">2025 - Present</span>
-                                <h4 class="text-2xl font-black mt-3 mb-1">AI Enablement Strategist</h4>
-                                <p class="text-gray-500 font-bold text-sm uppercase mb-4 tracking-tighter">Independent Consultant</p>
-                                <p class="text-gray-700 leading-relaxed">Working with business and technical leaders to devise internal AI enablement strategies to drive swift adoption and engagement.</p>
-                                <div class="flex justify-center mt-6">
-                                    <i class="fas fa-chevron-down text-pink-700 timeline-chevron text-sm transition-transform duration-300"></i>
-                                </div>
-                                <div class="expander text-left">
-                                    <ul class="space-y-3 text-sm text-gray-600">
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Gap Analysis</strong></li>
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Agentic AI Adoption</strong></li>
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Thought Leadership</strong></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="z-20 timeline-dot"></div>
-                        <div class="hidden md:block w-[45%]"></div>
-                    </div>
-                    <!-- SolarWinds Principal -->
-                    <div class="relative mb-24 flex items-center justify-between w-full reveal">
-                        <div class="hidden md:block w-[45%]"></div>
-                        <div class="z-20 timeline-dot"></div>
-                        <div class="w-full md:w-[45%] timeline-item pl-0 md:pl-12">
-                            <div class="timeline-card bg-[#f3f4f6] p-10 rounded-2xl border border-gray-100" onclick="toggleTimelineCard(this)">
-                                <span class="text-pink-700 font-black text-xs uppercase tracking-widest block mb-2">2022 - 2025</span>
-                                <h4 class="text-2xl font-black mt-3 mb-1">Principal People Development Partner</h4>
-                                <p class="text-gray-500 font-bold text-sm uppercase mb-4 tracking-tighter">SolarWinds</p>
-                                <p class="text-gray-700 leading-relaxed">Directed leadership development and tool rationalization to create an ecosystem that enabled leader-augmented and self-directed career development for over 2,000 employees.</p>
-                                <div class="flex justify-center mt-6">
-                                    <i class="fas fa-chevron-down text-pink-700 timeline-chevron text-sm transition-transform duration-300"></i>
-                                </div>
-                                <div class="expander">
-                                    <ul class="space-y-3 text-sm text-gray-600">
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Executive Partnership</strong></li>
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Transformation Leadership</strong></li>
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Strategic Alignment</strong></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- SolarWinds SM -->
-                    <div class="relative mb-24 flex items-center justify-between w-full reveal">
-                        <div class="w-full md:w-[45%] timeline-item text-right pr-0 md:pr-12">
-                            <div class="timeline-card bg-[#f3f4f6] p-10 rounded-2xl border border-gray-100" onclick="toggleTimelineCard(this)">
-                                <span class="text-pink-700 font-black text-xs uppercase tracking-widest block mb-2">2015 - 2022</span>
-                                <h4 class="text-2xl font-black mt-3 mb-1">Senior Manager, Internal Comms, Engagement</h4>
-                                <p class="text-gray-500 font-bold text-sm uppercase mb-4 tracking-tighter">SolarWinds</p>
-                                <p class="text-gray-700 leading-relaxed">Led a team of communications, learning, engagement, and talent branding professionals to support employees through constant, high-stakes change.</p>
-                                <div class="flex justify-center mt-6">
-                                    <i class="fas fa-chevron-down text-pink-700 timeline-chevron text-sm transition-transform duration-300"></i>
-                                </div>
-                                <div class="expander text-left">
-                                    <ul class="space-y-3 text-sm text-gray-600">
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Information Architecture</strong></li>
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Change Communications</strong> </li>
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Listening Loops</strong></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="z-20 timeline-dot"></div>
-                        <div class="hidden md:block w-[45%]"></div>
-                    </div>
-                    <!-- DFA -->
-                    <div class="relative mb-24 flex items-center justify-between w-full reveal">
-                        <div class="hidden md:block w-[45%]"></div>
-                        <div class="z-20 timeline-dot"></div>
-                        <div class="w-full md:w-[45%] timeline-item pl-0 md:pl-12">
-                            <div class="timeline-card bg-[#f3f4f6] p-10 rounded-2xl border border-gray-100" onclick="toggleTimelineCard(this)">
-                                <span class="text-pink-700 font-black text-xs uppercase tracking-widest block mb-2">2014 - 2015</span>
-                                <h4 class="text-2xl font-black mt-3 mb-1">Talent Management Consultant</h4>
-                                <p class="text-gray-500 font-bold text-sm uppercase mb-4 tracking-tighter">Dimensional Fund Advisors</p>
-                                <p class="text-gray-700 leading-relaxed">Rebuilt the global performance management program, transitioning the firm toward a high-transparency culture.</p>
-                                <div class="flex justify-center mt-6">
-                                    <i class="fas fa-chevron-down text-pink-700 timeline-chevron text-sm transition-transform duration-300"></i>
-                                </div>
-                                <div class="expander">
-                                    <ul class="space-y-3 text-sm text-gray-600">
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Program Design</strong></li>
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Focus Groups</strong></li>
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Culture Transformation</strong></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- SolarWinds LM -->
-                    <div class="relative mb-24 flex items-center justify-between w-full reveal">
-                        <div class="w-full md:w-[45%] timeline-item text-right pr-0 md:pr-12">
-                            <div class="timeline-card bg-[#f3f4f6] p-10 rounded-2xl border border-gray-100" onclick="toggleTimelineCard(this)">
-                                <span class="text-pink-700 font-black text-xs uppercase tracking-widest block mb-2">2011 - 2014</span>
-                                <h4 class="text-2xl font-black mt-3 mb-1">Learning and Development Program Manager</h4>
-                                <p class="text-gray-500 font-bold text-sm uppercase mb-4 tracking-tighter">SolarWinds</p>
-                                <p class="text-gray-700 leading-relaxed">Built foundational L&amp;D and Sales Enablement strategies, supporting the organization to reach its $1B revenue target and transform the management culture spanning all levels.</p>
-                                <div class="flex justify-center mt-6">
-                                    <i class="fas fa-chevron-down text-pink-700 timeline-chevron text-sm transition-transform duration-300"></i>
-                                </div>
-                                <div class="expander text-left">
-                                    <ul class="space-y-3 text-sm text-gray-600">
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Learning Ecosystems</strong></li>
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Global Standardization</strong></li>
-                                        <li><i class="fas fa-check-circle text-pink-700 mr-2"></i> <strong>Content Lifecycles</strong></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="z-20 timeline-dot"></div>
-                        <div class="hidden md:block w-[45%]"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    <!-- Case Studies Section -->
-    <section id="case-studies" class="py-24 bg-gray-800 text-white border-t border-gray-700/50">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center mb-14 reveal">
-                <h2 class="text-pink-400 font-black text-xs uppercase tracking-[0.3em] mb-3">Portfolio Highlights</h2>
-                <h3 class="text-4xl md:text-5xl font-black text-white">Featured Case Studies</h3>
-                <p class="text-gray-400 mt-3 text-base md:text-lg font-light max-w-2xl mx-auto">Interactive demos, automated workflows, custom user experiences.</p>
-            </div>
-
-            <!-- 4 Case Studies Grid (All fit on one line on desktop) -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch reveal">
-                
-                <!-- Card 1: Newsfeed Workflow -->
-                <a href="news-case-study.html" class="group bg-white/5 border border-white/10 hover:border-pink-500/80 hover:bg-white/10 p-7 rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between" style="text-decoration: none;">
-                    <div>
-                        <div class="mb-4">
-                            <span class="inline-block bg-pink-500/15 text-pink-300 text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full border border-pink-400/30 group-hover:bg-pink-500/25 group-hover:border-pink-400/50 transition">AI Automation</span>
-                        </div>
-                        <h4 class="text-xl font-black text-white mb-2 group-hover:text-pink-300 transition leading-snug">Newsfeed Workflow</h4>
-                        <p class="text-gray-300 text-xs leading-relaxed font-normal">Agentic AI pipeline automating real-time news ingestion, synthesis, and multi-channel distribution.</p>
-                    </div>
-                </a>
-
-                <!-- Card 2: Acme Flux AI Coach -->
-                <a href="micro-learning.html" class="group bg-white/5 border border-white/10 hover:border-pink-500/80 hover:bg-white/10 p-7 rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between" style="text-decoration: none;">
-                    <div>
-                        <div class="mb-4">
-                            <span class="inline-block bg-pink-500/15 text-pink-300 text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full border border-pink-400/30 group-hover:bg-pink-500/25 group-hover:border-pink-400/50 transition">Micro-Learning POC</span>
-                        </div>
-                        <h4 class="text-xl font-black text-white mb-2 group-hover:text-pink-300 transition leading-snug">Acme Flux AI Coach</h4>
-                        <p class="text-gray-300 text-xs leading-relaxed font-normal">Game-based mobile enablement tool teaching fundamental prompting concepts through situational practice.</p>
-                    </div>
-                </a>
-
-                <!-- Card 3: Software Simulation -->
-                <a href="micro-simulation-demo.html" class="group bg-white/5 border border-white/10 hover:border-pink-500/80 hover:bg-white/10 p-7 rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between" style="text-decoration: none;">
-                    <div>
-                        <div class="mb-4">
-                            <span class="inline-block bg-pink-500/15 text-pink-300 text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full border border-pink-400/30 group-hover:bg-pink-500/25 group-hover:border-pink-400/50 transition">Rapid Development</span>
-                        </div>
-                        <h4 class="text-xl font-black text-white mb-2 group-hover:text-pink-300 transition leading-snug">Software Simulation</h4>
-                        <p class="text-gray-300 text-xs leading-relaxed font-normal">Interactive walkthroughs and branching decision scenarios developed for rapid software enablement.</p>
-                    </div>
-                </a>
-
-                <!-- Card 4: The Stacks -->
-                <a href="the-stacks-demo.html" class="group bg-white/5 border border-white/10 hover:border-pink-500/80 hover:bg-white/10 p-7 rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between" style="text-decoration: none;">
-                    <div>
-                        <div class="mb-4">
-                            <span class="inline-block bg-pink-500/15 text-pink-300 text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full border border-pink-400/30 group-hover:bg-pink-500/25 group-hover:border-pink-400/50 transition">Reading App UX</span>
-                        </div>
-                        <h4 class="text-xl font-black text-white mb-2 group-hover:text-pink-300 transition leading-snug">The Stacks</h4>
-                        <p class="text-gray-300 text-xs leading-relaxed font-normal">Bespoke progressive web app focused on cozy user engagement, custom bookshelf sorting, and personal reading metrics.</p>
-                    </div>
-                </a>
-
-            </div>
+    <!-- 1. Hero Banner: Location, Name & Title -->
+    <section id="hero" class="berry-gradient hero-banner-responsive text-white px-6 relative">
+      <div class="max-w-5xl mx-auto">
+        <!-- Location & Experience Meta (Icon + Text Pairs) -->
+        <div class="flex flex-wrap items-center gap-x-7 gap-y-2.5 text-pink-100 text-xs sm:text-sm font-semibold tracking-wide mb-4 sm:mb-5">
+          <span class="inline-flex items-center gap-2">
+            <i class="fas fa-location-dot text-pink-200"></i> Austin, TX
+          </span>
+          <span class="inline-flex items-center gap-2">
+            <i class="fas fa-house text-pink-200"></i> US Remote
+          </span>
+          <span class="inline-flex items-center gap-2">
+            <i class="fas fa-award text-pink-200"></i> 15+ Years
+          </span>
         </div>
+
+        <!-- Name & Catch-All Title -->
+        <h1 class="text-5xl sm:text-6xl md:text-7xl text-white tracking-tight leading-[1.06] mb-2.5">
+          Lily Morin McKay
+        </h1>
+        <p class="text-xl sm:text-2xl md:text-3xl text-pink-100 tracking-wide" style="font-family: 'Tenor Sans', sans-serif;">
+          L&amp;D, Internal Comms &amp; AI Enablement Leader
+        </p>
+      </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Overlapping Intro, Metrics & Core Competencies (White Background) -->
+    <section id="highlights" class="bg-white pb-16 md:pb-20 px-6">
+      <div class="max-w-5xl mx-auto">
+        <!-- Overlapping Editorial Intro Card (Centered on Mobile, Offset on Desktop) -->
+        <div class="about-card-responsive mx-auto md:ml-10 lg:ml-14 md:mr-0 relative z-10 bg-pink-50 border border-pink-200/70 rounded-md px-6 sm:px-9 py-6 shadow-md">
+          <p class="text-xs font-bold uppercase tracking-[0.22em] text-pink-700 mb-3">About Me</p>
+
+          <p class="text-base sm:text-lg text-gray-800 leading-relaxed mb-5">
+            I'm a people experience leader with 15+ years building global L&amp;D, internal communications, and technical enablement functions from scratch across high-growth tech and financial services organizations.
+          </p>
+
+          <!-- 1:2 Split Row: Left Pull Quote + Right Second Paragraph -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 items-center">
+            <blockquote
+              class="md:col-span-1 relative border-2 border-[#1F5660] rounded-xl px-5 py-4 my-1 text-[#1F5660] text-xl sm:text-2xl leading-snug tracking-wide"
+              style="font-family: 'Tenor Sans', sans-serif;"
+            >
+              <span
+                aria-hidden="true"
+                class="absolute -top-3.5 left-4 bg-pink-50 px-2 text-[#1F5660] text-lg leading-none"
+              >
+                <i class="fas fa-quote-left"></i>
+              </span>
+              <span class="relative z-10 block">I treat internal programs like products!</span>
+              <span
+                aria-hidden="true"
+                class="absolute -bottom-3.5 right-4 bg-pink-50 px-2 text-[#1F5660] text-lg leading-none"
+              >
+                <i class="fas fa-quote-right"></i>
+              </span>
+            </blockquote>
+
+            <p class="md:col-span-2 text-base sm:text-lg text-gray-800 leading-relaxed">
+              By combining UX design rigor, adult learning science, and change management frameworks, I build learning ecosystems, leadership academies, and custom tools that drive quick adoption and measurable impact.
+            </p>
+          </div>
+
+          <!-- Subtle Quick-Jump Links -->
+          <div class="mt-5 flex items-center justify-end gap-3 text-xs font-bold uppercase tracking-[0.22em] text-[#1F5660]">
+            <a href="#portfolio" class="hover:text-[#163F47] hover:underline underline-offset-4 transition">Projects</a>
+            <span class="text-[#1F5660]/45" aria-hidden="true">&bull;</span>
+            <a href="#experience" class="hover:text-[#163F47] hover:underline underline-offset-4 transition">Experience</a>
+          </div>
+        </div>
+
+        <div class="space-y-12 md:space-y-14">
+        <!-- Impact Metrics (4 Berry Gradient Tiles) -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div class="berry-gradient text-white rounded-xl p-6 text-center shadow-sm">
+            <div class="text-3xl sm:text-4xl text-white leading-none mb-2" style="font-family: 'Tenor Sans', sans-serif;">3 CEOs</div>
+            <p class="text-xs font-semibold text-pink-100 uppercase tracking-wider">Executive Stakeholders</p>
+          </div>
+          <div class="berry-gradient text-white rounded-xl p-6 text-center shadow-sm">
+            <div class="text-3xl sm:text-4xl text-white leading-none mb-2" style="font-family: 'Tenor Sans', sans-serif;">12+</div>
+            <p class="text-xs font-semibold text-pink-100 uppercase tracking-wider">Acquisitions</p>
+          </div>
+          <div class="berry-gradient text-white rounded-xl p-6 text-center shadow-sm">
+            <div class="text-3xl sm:text-4xl text-white leading-none mb-2" style="font-family: 'Tenor Sans', sans-serif;">2k+</div>
+            <p class="text-xs font-semibold text-pink-100 uppercase tracking-wider">Global Audience</p>
+          </div>
+          <div class="berry-gradient text-white rounded-xl p-6 text-center shadow-sm">
+            <div class="text-3xl sm:text-4xl text-white leading-none mb-2" style="font-family: 'Tenor Sans', sans-serif;">6x</div>
+            <p class="text-xs font-semibold text-pink-100 uppercase tracking-wider">Content Production</p>
+          </div>
+        </div>
+
+        <!-- Core Competencies (Centered, Bullet-Separated, No Lines) -->
+        <div class="text-center">
+          <p class="text-pink-700 font-bold text-xs uppercase tracking-[0.25em] mb-5">
+            Core Competencies &amp; Specialties
+          </p>
+          <div class="space-y-2.5 text-sm sm:text-[15px] text-gray-800 font-medium max-w-4xl mx-auto">
+            <p class="flex flex-wrap justify-center items-center gap-x-3 gap-y-1.5">
+              <span>Learning &amp; Development</span>
+              <span class="text-pink-600" aria-hidden="true">&bull;</span>
+              <span>Internal Communications</span>
+              <span class="text-pink-600" aria-hidden="true">&bull;</span>
+              <span>AI Enablement</span>
+              <span class="text-pink-600" aria-hidden="true">&bull;</span>
+              <span>Automated Workflows</span>
+            </p>
+            <p class="flex flex-wrap justify-center items-center gap-x-3 gap-y-1.5">
+              <span>Employee Experience</span>
+              <span class="text-pink-600" aria-hidden="true">&bull;</span>
+              <span>Prosci / ADKAR</span>
+              <span class="text-pink-600" aria-hidden="true">&bull;</span>
+              <span>User Experience</span>
+              <span class="text-pink-600" aria-hidden="true">&bull;</span>
+              <span>Information Architecture</span>
+            </p>
+            <p class="flex flex-wrap justify-center items-center gap-x-3 gap-y-1.5">
+              <span>Leadership &amp; Talent Development</span>
+              <span class="text-pink-600" aria-hidden="true">&bull;</span>
+              <span>Sales &amp; GTM Enablement</span>
+              <span class="text-pink-600" aria-hidden="true">&bull;</span>
+              <span>Executive Storytelling</span>
+              <span class="text-pink-600" aria-hidden="true">&bull;</span>
+              <span>Program Evaluation</span>
+            </p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Project Showcase Section -->
+    <section id="portfolio" class="py-20 md:py-28 berry-gradient-reverse px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-14 reveal">
+          <p class="text-pink-200 font-bold text-xs uppercase tracking-[0.25em] mb-3">Proof of Work</p>
+          <h2 class="text-3xl md:text-5xl font-extrabold text-white">Project Showcase</h2>
+          <p class="text-pink-100 mt-4 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+            Interactive apps, automated AI workflows, and enablement prototypes designed and shipped to turn strategy into everyday adoption.
+          </p>
+        </div>
+
+        <!-- Featured Motion Spotlight: Acme Flux AI Coach (Looping Video) -->
+        <div class="mb-9 reveal">
+          <div class="portfolio-spotlight editorial-card grid lg:grid-cols-12 rounded-xl bg-white overflow-hidden">
+            <!-- Looping Motion Video Frame -->
+            <div class="lg:col-span-6 bg-[#fdf2f8] relative flex items-center justify-center p-5 sm:p-7">
+              <div class="relative w-full max-w-md mx-auto rounded-xl overflow-hidden shadow-md border border-pink-200/70 bg-[#fdf2f8]">
+                <video
+                  id="featured-motion-video"
+                  class="w-full h-auto block"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  preload="auto"
+                  aria-label="Looping preview of Acme Flux AI Coach mobile micro-learning app"
+                >
+                  <source src="acme-flux-motion.mp4" type="video/mp4" />
+                </video>
+                <button
+                  id="video-toggle-btn"
+                  type="button"
+                  onclick="togglePreviewVideo()"
+                  aria-label="Pause preview video"
+                  class="absolute bottom-3 right-3 bg-white/90 hover:bg-white text-[#1F5660] border border-[#1F5660]/25 text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-lg shadow-sm backdrop-blur-sm transition flex items-center gap-1.5 cursor-pointer"
+                >
+                  <i id="video-toggle-icon" class="fas fa-pause text-[9px]"></i>
+                  <span id="video-toggle-label">Pause</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Featured Project Copy -->
+            <div class="lg:col-span-6 p-8 sm:p-10 flex flex-col justify-center">
+              <div class="flex flex-wrap items-center gap-2.5 mb-3">
+                <span class="text-[#B23267] text-[11px] font-bold uppercase tracking-[0.2em]">
+                  Featured Interactive Demo
+                </span>
+                <span class="text-[#1F5660]/40" aria-hidden="true">&bull;</span>
+                <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-[#1F5660]">Micro-Learning PWA</span>
+              </div>
+
+              <h3 class="text-2xl sm:text-3xl text-gray-900 mb-3 leading-snug">
+                Acme Flux AI Coach
+              </h3>
+
+              <p class="text-gray-700 text-sm sm:text-base leading-relaxed mb-5">
+                A game-based mobile Progressive Web App built to help hesitant employees build real AI fluency without ever touching a blank prompt box. Uses short situational challenges, interactive flaw-spotting, and XP progression to teach practical prompt engineering fundamentals.
+              </p>
+
+              <p class="text-xs font-semibold tracking-wide text-[#1F5660] mb-7 flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                <span>React + Vite</span>
+                <span class="text-[#1F5660]/40" aria-hidden="true">&bull;</span>
+                <span>AI Fluency</span>
+                <span class="text-[#1F5660]/40" aria-hidden="true">&bull;</span>
+                <span>Gamified Micro-Learning</span>
+                <span class="text-[#1F5660]/40" aria-hidden="true">&bull;</span>
+                <span>Mobile-First UX</span>
+              </p>
+
+              <div>
+                <a
+                  href="micro-learning.html"
+                  class="btn-tactile group inline-flex items-center justify-center gap-2.5 text-white font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-lg"
+                  style="text-decoration: none;"
+                >
+                  Explore Case Study &amp; Live Demo
+                  <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Column Project Grid: Competency Explorer, Newsfeed, The Stacks -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7 items-stretch reveal">
+          <!-- Competency Explorer (Links to Live App until Case Study is Published) -->
+          <a
+            href="https://mslilymckay.github.io/competency-wheel/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card editorial-card group flex flex-col justify-between bg-white rounded-xl p-7 transition-all duration-300"
+            style="text-decoration: none;"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="text-[#B23267] text-[11px] font-bold uppercase tracking-[0.2em]">
+                  Flagship Talent Platform
+                </span>
+                <span class="w-9 h-9 rounded-full bg-pink-50 text-[#B23267] flex items-center justify-center group-hover:bg-[#B23267] group-hover:text-white transition flex-shrink-0">
+                  <i class="fas fa-compass text-sm"></i>
+                </span>
+              </div>
+              <h3 class="text-2xl text-gray-900 mb-3 group-hover:text-[#B23267] transition leading-snug">
+                Competency Explorer
+              </h3>
+              <p class="text-gray-700 text-sm leading-relaxed mb-5">
+                Full-stack talent architecture platform turning static competency frameworks into an interactive experience with 15-scenario ipsative testing, radar profiling, polar SVG sunburst exploration, and 70-20-10 growth blueprints.
+              </p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-[#1F5660] mb-5 flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span>React + Vite</span>
+                <span class="text-[#1F5660]/40" aria-hidden="true">&bull;</span>
+                <span>Supabase</span>
+                <span class="text-[#1F5660]/40" aria-hidden="true">&bull;</span>
+                <span>SVG Math</span>
+              </p>
+              <div class="pt-4 border-t border-[#EFE2E8] flex items-center justify-between text-[#B23267] font-bold text-xs uppercase tracking-[0.16em]">
+                <span>Launch Live App</span>
+                <i class="fas fa-arrow-up-right-from-square text-[11px] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </div>
+            </div>
+          </a>
+
+          <!-- Newsfeed -->
+          <a
+            href="news-case-study.html"
+            class="project-card editorial-card group flex flex-col justify-between bg-white rounded-xl p-7 transition-all duration-300"
+            style="text-decoration: none;"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="text-[#B23267] text-[11px] font-bold uppercase tracking-[0.2em]">
+                  Agentic AI Automation
+                </span>
+                <span class="w-9 h-9 rounded-full bg-pink-50 text-[#B23267] flex items-center justify-center group-hover:bg-[#B23267] group-hover:text-white transition flex-shrink-0">
+                  <i class="fas fa-newspaper text-sm"></i>
+                </span>
+              </div>
+              <h3 class="text-2xl text-gray-900 mb-3 group-hover:text-[#B23267] transition leading-snug">
+                Newsfeed
+              </h3>
+              <p class="text-gray-700 text-sm leading-relaxed mb-5">
+                Automated Zapier and GenAI workflow that ingests external news, synthesizes brand-aligned takeaways, generates intranet story pages, and delivers targeted Slack channel briefings in the flow of work.
+              </p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-[#1F5660] mb-5 flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span>Zapier Agents</span>
+                <span class="text-[#1F5660]/40" aria-hidden="true">&bull;</span>
+                <span>Internal Comms</span>
+                <span class="text-[#1F5660]/40" aria-hidden="true">&bull;</span>
+                <span>Slack &amp; Intranet</span>
+              </p>
+              <div class="pt-4 border-t border-[#EFE2E8] flex items-center justify-between text-[#B23267] font-bold text-xs uppercase tracking-[0.16em]">
+                <span>View Case Study</span>
+                <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+              </div>
+            </div>
+          </a>
+
+          <!-- The Stacks -->
+          <a
+            href="the-stacks-demo.html"
+            class="project-card editorial-card group flex flex-col justify-between bg-white rounded-xl p-7 transition-all duration-300"
+            style="text-decoration: none;"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="text-[#B23267] text-[11px] font-bold uppercase tracking-[0.2em]">
+                  Reading App UX
+                </span>
+                <span class="w-9 h-9 rounded-full bg-pink-50 text-[#B23267] flex items-center justify-center group-hover:bg-[#B23267] group-hover:text-white transition flex-shrink-0">
+                  <i class="fas fa-book-open text-sm"></i>
+                </span>
+              </div>
+              <h3 class="text-2xl text-gray-900 mb-3 group-hover:text-[#B23267] transition leading-snug">
+                The Stacks
+              </h3>
+              <p class="text-gray-700 text-sm leading-relaxed mb-5">
+                Bespoke mobile-first Progressive Web App designed around cozy UX, custom bookshelf organization, and personal reading analytics—showcasing rapid user-centered prototyping from real requirements to deployed app.
+              </p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-[#1F5660] mb-5 flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span>PWA</span>
+                <span class="text-[#1F5660]/40" aria-hidden="true">&bull;</span>
+                <span>UX Design</span>
+                <span class="text-[#1F5660]/40" aria-hidden="true">&bull;</span>
+                <span>Data Storytelling</span>
+              </p>
+              <div class="pt-4 border-t border-[#EFE2E8] flex items-center justify-between text-[#B23267] font-bold text-xs uppercase tracking-[0.16em]">
+                <span>Explore Case Study</span>
+                <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform"></i>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Job Timeline Section -->
+    <section id="experience" class="py-20 md:py-28 bg-alabaster px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 md:mb-20 reveal">
+          <p class="text-[#B23267] font-bold text-xs uppercase tracking-[0.25em] mb-3">Career &amp; Impact</p>
+          <h2 class="text-3xl md:text-5xl text-gray-900">Experience Timeline</h2>
+          <p class="text-gray-600 max-w-2xl mx-auto mt-4 text-base md:text-lg leading-relaxed">
+            15+ years building foundational L&amp;D, communications, and enablement functions that scale through rapid growth and high-stakes change.
+          </p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <!-- Consulting Block -->
+          <div class="relative mb-14 flex items-center justify-between w-full reveal">
+            <div class="w-full md:w-[46%] timeline-item pr-0 md:pr-10">
+              <div class="timeline-card bg-white p-7 sm:p-8 rounded-xl text-left">
+                <span class="text-[#1F5660] font-bold text-xs uppercase tracking-[0.18em] block mb-2">Jun. 2025 – Present</span>
+                <h3 class="text-xl text-gray-900 mb-1">AI Enablement &amp; Learning Strategy Consultant</h3>
+                <p class="text-gray-500 font-semibold text-xs uppercase tracking-wider mb-1">Ms. Lily McKay Consulting &bull; Austin, TX</p>
+                <p class="text-gray-600 text-xs mb-4"><strong>Featured Clients:</strong> Alotten Strategic HR Management, The Knot Worldwide</p>
+                <ul class="space-y-2.5 text-sm text-gray-700">
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Cut average module development from 80 hours to under 15 via rapid SOPs, templates, and AI workflows.</span></li>
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Increased operational capacity by 200% by building custom GenAI agents and automated pathways.</span></li>
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Delivered a FY26 L&amp;D roadmap for 2,000+ staff in 30 days and led L&amp;D tool rationalization.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="z-20 timeline-dot"></div>
+            <div class="hidden md:block w-[46%]"></div>
+          </div>
+
+          <!-- SolarWinds Principal -->
+          <div class="relative mb-14 flex items-center justify-between w-full reveal">
+            <div class="hidden md:block w-[46%]"></div>
+            <div class="z-20 timeline-dot"></div>
+            <div class="w-full md:w-[46%] timeline-item pl-0 md:pl-10">
+              <div class="timeline-card bg-white p-7 sm:p-8 rounded-xl text-left">
+                <span class="text-[#1F5660] font-bold text-xs uppercase tracking-[0.18em] block mb-2">Oct. 2022 – Mar. 2025</span>
+                <h3 class="text-xl text-gray-900 mb-1">Principal People Development Partner</h3>
+                <p class="text-gray-500 font-semibold text-xs uppercase tracking-wider mb-4">SolarWinds &bull; Austin, TX</p>
+                <ul class="space-y-2.5 text-sm text-gray-700">
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Upskilled 200+ staff and surfaced 50+ automation use cases via an enterprise AI Champions program and promptathons (AI hackathons).</span></li>
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Lifted Voice of Employee scores by 15% and drove 80% succession readiness in the VP/Director LEAD Academy.</span></li>
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Increased M365 and SharePoint ("SolarLink") asset findability by 35% through UX taxonomy redesign.</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- SolarWinds Sr. Manager -->
+          <div class="relative mb-14 flex items-center justify-between w-full reveal">
+            <div class="w-full md:w-[46%] timeline-item pr-0 md:pr-10">
+              <div class="timeline-card bg-white p-7 sm:p-8 rounded-xl text-left">
+                <span class="text-[#1F5660] font-bold text-xs uppercase tracking-[0.18em] block mb-2">Jun. 2015 – Oct. 2022</span>
+                <h3 class="text-xl text-gray-900 mb-1">Sr. Manager, Employee Experience &amp; Internal Communications</h3>
+                <p class="text-gray-500 font-semibold text-xs uppercase tracking-wider mb-4">SolarWinds &bull; Austin, TX</p>
+                <ul class="space-y-2.5 text-sm text-gray-700">
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Increased internal comms output by 6x and engagement by 10x over 3 years while managing 4 program managers for 2,000+ staff.</span></li>
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Launched 5 inaugural global ERGs (Pride, POC, Early Career, Vets, Women) and led change comms across 12+ M&amp;As, an IPO, and a major cyber crisis.</span></li>
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Achieved 80%+ global viewership on "Business Casual," a 10-part executive video series humanizing C-suite leaders.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="z-20 timeline-dot"></div>
+            <div class="hidden md:block w-[46%]"></div>
+          </div>
+
+          <!-- Dimensional Fund Advisors -->
+          <div class="relative mb-14 flex items-center justify-between w-full reveal">
+            <div class="hidden md:block w-[46%]"></div>
+            <div class="z-20 timeline-dot"></div>
+            <div class="w-full md:w-[46%] timeline-item pl-0 md:pl-10">
+              <div class="timeline-card bg-white p-7 sm:p-8 rounded-xl text-left">
+                <span class="text-[#1F5660] font-bold text-xs uppercase tracking-[0.18em] block mb-2">Oct. 2014 – Jun. 2015</span>
+                <h3 class="text-xl text-gray-900 mb-1">Senior Associate, Talent Management (Contract)</h3>
+                <p class="text-gray-500 font-semibold text-xs uppercase tracking-wider mb-4">Dimensional Fund Advisors &bull; Austin, TX</p>
+                <ul class="space-y-2.5 text-sm text-gray-700">
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Transitioned global offices to a transparent, coaching-focused "no ratings" performance model in a regulated financial environment.</span></li>
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Built manager coaching toolkits, focus groups, and global LMS compliance tracking standards.</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- SolarWinds L&D Manager -->
+          <div class="relative mb-14 flex items-center justify-between w-full reveal">
+            <div class="w-full md:w-[46%] timeline-item pr-0 md:pr-10">
+              <div class="timeline-card bg-white p-7 sm:p-8 rounded-xl text-left">
+                <span class="text-[#1F5660] font-bold text-xs uppercase tracking-[0.18em] block mb-2">Jan. 2012 – Oct. 2014</span>
+                <h3 class="text-xl text-gray-900 mb-1">Learning and Development Manager</h3>
+                <p class="text-gray-500 font-semibold text-xs uppercase tracking-wider mb-4">SolarWinds &bull; Austin, TX</p>
+                <ul class="space-y-2.5 text-sm text-gray-700">
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Built the first centralized L&amp;D function from scratch and launched Saba LMS across 15+ countries and 2,000+ staff.</span></li>
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Cut new-hire ramp time by 15% during a $1B revenue expansion and supported 90%+ renewal rates.</span></li>
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Drove 100% Salesforce CRM rep adoption and upskilled 400+ people leaders via Manager Basics.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="z-20 timeline-dot"></div>
+            <div class="hidden md:block w-[46%]"></div>
+          </div>
+
+          <!-- SolarWinds / TriGeo -->
+          <div class="relative mb-4 flex items-center justify-between w-full reveal">
+            <div class="hidden md:block w-[46%]"></div>
+            <div class="z-20 timeline-dot"></div>
+            <div class="w-full md:w-[46%] timeline-item pl-0 md:pl-10">
+              <div class="timeline-card bg-white p-7 sm:p-8 rounded-xl text-left">
+                <span class="text-[#1F5660] font-bold text-xs uppercase tracking-[0.18em] block mb-2">Jun. 2010 – Jan. 2012</span>
+                <h3 class="text-xl text-gray-900 mb-1">Information Developer &amp; Customer Trainer</h3>
+                <p class="text-gray-500 font-semibold text-xs uppercase tracking-wider mb-1">SolarWinds &bull; Austin, TX</p>
+                <p class="text-gray-500 text-xs mb-4">Formerly TriGeo Network Security (acquired June 2011)</p>
+                <ul class="space-y-2.5 text-sm text-gray-700">
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Facilitated weekly live technical clinics on security hardware appliances, SIEM setup, and SecOps workflows.</span></li>
+                  <li><i class="fas fa-check text-[#B23267] text-xs"></i><span>Authored user manuals, UI copy, release notes, and lab guides across 5+ cybersecurity products.</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Contact Section (Injected via script.js with lily@mslilymckay.com) -->
     <div id="global-contact"></div>
 
     <!-- Footer -->
     <footer id="global-footer"></footer>
+
     <!-- Script -->
-        <script src="script.js?v=1.0.9"></script>
+    <script src="script.js?v=1.2.5"></script>
+  </body>
 </html>
