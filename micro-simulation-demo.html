@@ -21,7 +21,7 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
         
         <!-- Style -->
-        <link rel="stylesheet" href="style.css?v=1.2.5" />
+        <link rel="stylesheet" href="style.css?v=1.2.6" />
 
         <!-- Open Graph / Facebook -->
         <meta property="og:type" content="website" />
@@ -31,12 +31,20 @@
     </head>
     
     <body>
+        <!-- Fullscreen blurred backdrop -->
+        <div id="blur-backdrop" class="fixed inset-0 bg-white/60 backdrop-blur-md z-[100] opacity-0 pointer-events-none transition-opacity duration-500 cursor-pointer">
+        </div>
+
+        <!-- Close button -->
+        <button id="close-demo-btn" class="fixed top-6 right-6 w-12 h-12 bg-gray-800 text-white rounded-full flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-500 z-[110] hover:bg-pink-700 cursor-pointer shadow-xl" aria-label="Close demo">
+          <i class="fas fa-times text-xl"></i>
+        </button>
 
     <!-- Static Header -->
     <header id="global-header"></header>
 
     <!-- Lighter Hero Section -->
-        <section class="bg-pink-50 pt-36 pb-16 px-6 border-b border-pink-100/50">
+        <section class="bg-pink-50 pt-28 md:pt-32 pb-12 md:pb-14 px-6 border-b border-pink-100/50">
             <div class="max-w-4xl mx-auto text-center">
                 <span class="text-pink-700 font-bold tracking-[0.2em] text-xs uppercase opacity-70">
                     Microlearning & Technology Enablement Demo
@@ -55,16 +63,39 @@
             <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-start">
                 
                 <!-- Phone Mockup Container (5 cols on desktop) -->
-                <div class="lg:col-span-5 lg:sticky lg:top-24 flex justify-center lg:justify-start reveal">
-                    <div class="relative border-gray-800 bg-gray-800 border-[12px] rounded-[2.5rem] w-[340px] h-[690px] lg:h-[85vh] lg:max-h-[900px] lg:min-h-[560px] lg:aspect-[375/680] lg:w-auto shadow-2xl overflow-hidden flex-shrink-0">
-                        <!-- Speaker / Camera notch notch -->
-                        <div class="absolute top-0 left-1/2 transform -translate-x-1/2 h-5 w-32 bg-gray-800 rounded-b-xl z-20 flex justify-center items-center">
+                <div id="phone-mockup-wrapper" class="lg:col-span-5 lg:sticky lg:top-24 flex justify-center lg:justify-start relative">
+                    <div id="mockup-placeholder" class="hidden w-[340px] h-[690px] lg:h-[85vh] lg:max-h-[900px] lg:min-h-[560px] lg:aspect-[375/680] lg:w-auto flex-shrink-0"></div>
+                    <div id="phone-mockup" class="relative border-gray-800 bg-gray-800 border-[12px] rounded-[2.5rem] w-[340px] h-[690px] lg:h-[85vh] lg:max-h-[900px] lg:min-h-[560px] lg:aspect-[375/680] lg:w-auto shadow-2xl overflow-hidden flex-shrink-0">
+                        <!-- Speaker / Camera notch -->
+                        <div class="absolute top-0 left-1/2 transform -translate-x-1/2 h-5 w-32 bg-gray-800 rounded-b-xl z-30 flex justify-center items-center">
                             <div class="w-12 h-1 bg-gray-700 rounded-full mb-1"></div>
                         </div>
 
                         <!-- Gemini Interface Mastery Module -->
-                        <div class="w-full h-full bg-white rounded-[1.8rem] overflow-hidden relative">
-                            <iframe src="interface_mastery.html" class="w-full h-full border-none z-10 relative"></iframe>
+                        <div class="w-full h-full bg-white rounded-[1.8rem] overflow-hidden relative flex flex-col items-center justify-center">
+                            <!-- View Demo Overlay -->
+                            <div id="demo-overlay" class="absolute inset-0 z-20 flex flex-col items-center justify-center bg-gradient-to-b from-pink-50 to-white px-6 text-center transition-all duration-500 ease-in-out">
+                                <div class="absolute top-10 left-10 w-24 h-24 bg-pink-200/30 rounded-full blur-xl pointer-events-none"></div>
+                                <div class="absolute bottom-10 right-10 w-24 h-24 bg-pink-300/20 rounded-full blur-xl pointer-events-none"></div>
+
+                                <div class="w-16 h-16 rounded-2xl bg-pink-700/10 flex items-center justify-center mb-4 border border-pink-700/20 shadow-sm relative z-10">
+                                    <i class="fas fa-wand-magic-sparkles text-2xl text-pink-700"></i>
+                                </div>
+
+                                <h3 class="text-xl font-bold text-gray-800 mb-2 uppercase tracking-wide relative z-10" style="font-family: 'Tenor Sans', sans-serif;">
+                                    Interface Mastery
+                                </h3>
+                                <p class="text-xs text-gray-500 mb-6 max-w-[200px] leading-relaxed relative z-10">
+                                    Interactive mobile walkthrough and scenario-based software simulation.
+                                </p>
+
+                                <button id="start-demo-btn" class="btn-tactile relative z-10 text-white font-bold text-xs uppercase tracking-wider px-6 py-3 rounded-lg flex items-center gap-2 cursor-pointer">
+                                    <i class="fas fa-play text-[10px]"></i> Start Demo
+                                </button>
+                            </div>
+
+                            <!-- Iframe (src deferred to data-src to prevent load) -->
+                            <iframe id="demo-iframe" data-src="interface_mastery.html" class="w-full h-full border-none z-0 opacity-0 transition-opacity duration-500 ease-in-out"></iframe>
                         </div>
                     </div>
                 </div>
@@ -148,6 +179,6 @@
     <footer id="global-footer"></footer>
 
     <!-- Scripts -->
-        <script src="script.js?v=1.2.5"></script>
+        <script src="script.js?v=1.2.6"></script>
     </body>
 </html>

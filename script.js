@@ -92,6 +92,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initGlobalElements();
   initZoomOverlay();
   initFeaturedVideo();
+  initPhoneDemoLauncher();
 
   if (document.getElementById('step-inner')) {
     showStep(1);
@@ -99,6 +100,199 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.reveal').forEach((r) => observer.observe(r));
 });
+
+function initPhoneDemoLauncher() {
+  const startBtn = document.getElementById('start-demo-btn');
+  const overlay = document.getElementById('demo-overlay');
+  const iframe = document.getElementById('demo-iframe');
+  const mockup = document.getElementById('phone-mockup');
+  const mockupWrapper = document.getElementById('phone-mockup-wrapper');
+  const backdrop = document.getElementById('blur-backdrop');
+  const closeBtn = document.getElementById('close-demo-btn');
+  const placeholder = document.getElementById('mockup-placeholder');
+  const globalHeader = document.getElementById('global-header');
+
+  if (!startBtn || !overlay || !iframe || !mockup || !backdrop || !closeBtn) return;
+
+  let isFullscreen = false;
+  let isAnimating = false;
+
+  function getFullscreenTarget() {
+    const padding = 24;
+    const maxH = Math.min(window.innerHeight - padding * 2, 880);
+    const aspectRatio = 375 / 680;
+    let targetH = maxH;
+    let targetW = targetH * aspectRatio;
+
+    if (targetW > window.innerWidth - padding * 2) {
+      targetW = window.innerWidth - padding * 2;
+      targetH = targetW / aspectRatio;
+    }
+
+    return {
+      top: (window.innerHeight - targetH) / 2,
+      left: (window.innerWidth - targetW) / 2,
+      width: targetW,
+      height: targetH
+    };
+  }
+
+  function openDemo() {
+    if (isFullscreen || isAnimating) return;
+    isAnimating = true;
+    isFullscreen = true;
+
+    if (!iframe.src || iframe.src === 'about:blank' || iframe.src === window.location.href) {
+      iframe.src = iframe.getAttribute('data-src');
+    }
+
+    const startRect = mockup.getBoundingClientRect();
+
+    if (placeholder) {
+      placeholder.style.width = startRect.width + 'px';
+      placeholder.style.height = startRect.height + 'px';
+      placeholder.classList.remove('hidden');
+    }
+
+    if (mockupWrapper) {
+      mockupWrapper.style.zIndex = '101';
+    }
+
+    const headerBottom = globalHeader ? globalHeader.getBoundingClientRect().bottom : 80;
+    if (globalHeader && startRect.top < headerBottom) {
+      globalHeader.style.zIndex = '105';
+    }
+
+    mockup.style.position = 'fixed';
+    mockup.style.top = startRect.top + 'px';
+    mockup.style.left = startRect.left + 'px';
+    mockup.style.width = startRect.width + 'px';
+    mockup.style.height = startRect.height + 'px';
+    mockup.style.margin = '0';
+    mockup.style.maxWidth = 'none';
+    mockup.style.maxHeight = 'none';
+    mockup.style.minHeight = '0';
+    mockup.style.transform = 'none';
+    mockup.style.transition = 'none';
+    mockup.style.zIndex = '101';
+
+    backdrop.classList.remove('opacity-0', 'pointer-events-none');
+    closeBtn.classList.remove('opacity-0', 'pointer-events-none');
+    overlay.classList.add('opacity-0');
+    overlay.style.pointerEvents = 'none';
+    iframe.classList.remove('opacity-0');
+    iframe.classList.add('z-[111]');
+    document.body.style.overflow = 'hidden';
+
+    mockup.offsetHeight;
+
+    const target = getFullscreenTarget();
+    const animDuration = 600;
+    const easing = 'cubic-bezier(0.16, 1, 0.3, 1)';
+
+    mockup.style.transition = `top ${animDuration}ms ${easing}, left ${animDuration}ms ${easing}, width ${animDuration}ms ${easing}, height ${animDuration}ms ${easing}, box-shadow ${animDuration}ms ease`;
+    mockup.style.top = target.top + 'px';
+    mockup.style.left = target.left + 'px';
+    mockup.style.width = target.width + 'px';
+    mockup.style.height = target.height + 'px';
+    mockup.style.boxShadow = '0 25px 50px -12px rgba(0, 0, 0, 0.5)';
+
+    setTimeout(() => {
+      isAnimating = false;
+      if (globalHeader) {
+        globalHeader.style.zIndex = '';
+      }
+    }, animDuration);
+  }
+
+  function closeDemo() {
+    if (!isFullscreen || isAnimating) return;
+    isAnimating = true;
+
+    backdrop.classList.add('opacity-0', 'pointer-events-none');
+    closeBtn.classList.add('opacity-0', 'pointer-events-none');
+
+    overlay.classList.remove('opacity-0');
+    overlay.style.pointerEvents = 'auto';
+    iframe.classList.add('opacity-0');
+    iframe.classList.remove('z-[111]');
+
+    const returnRect = placeholder ? placeholder.getBoundingClientRect() : mockup.getBoundingClientRect();
+    const animDuration = 500;
+
+    const currentHeaderBottom = globalHeader ? globalHeader.getBoundingClientRect().bottom : 80;
+    if (globalHeader && returnRect.top < currentHeaderBottom) {
+      globalHeader.style.zIndex = '105';
+    }
+    const easing = 'cubic-bezier(0.25, 1, 0.5, 1)';
+
+    mockup.style.transition = `top ${animDuration}ms ${easing}, left ${animDuration}ms ${easing}, width ${animDuration}ms ${easing}, height ${animDuration}ms ${easing}, box-shadow ${animDuration}ms ease`;
+    mockup.style.top = returnRect.top + 'px';
+    mockup.style.left = returnRect.left + 'px';
+    mockup.style.width = returnRect.width + 'px';
+    mockup.style.height = returnRect.height + 'px';
+    mockup.style.boxShadow = '';
+
+    const finalizeClose = () => {
+      mockup.removeEventListener('transitionend', handleTransitionEnd);
+      mockup.style.position = '';
+      mockup.style.top = '';
+      mockup.style.left = '';
+      mockup.style.width = '';
+      mockup.style.height = '';
+      mockup.style.margin = '';
+      mockup.style.maxWidth = '';
+      mockup.style.maxHeight = '';
+      mockup.style.minHeight = '';
+      mockup.style.transform = '';
+      mockup.style.zIndex = '';
+      mockup.style.transition = '';
+      mockup.style.boxShadow = '';
+
+      if (mockupWrapper) mockupWrapper.style.zIndex = '';
+      if (globalHeader) globalHeader.style.zIndex = '';
+      if (placeholder) {
+        placeholder.classList.add('hidden');
+        placeholder.style.width = '';
+        placeholder.style.height = '';
+      }
+
+      iframe.src = 'about:blank';
+      document.body.style.overflow = '';
+      isFullscreen = false;
+      isAnimating = false;
+    };
+
+    const handleTransitionEnd = (e) => {
+      if (e.target === mockup && (e.propertyName === 'top' || e.propertyName === 'height')) {
+        finalizeClose();
+      }
+    };
+
+    mockup.addEventListener('transitionend', handleTransitionEnd);
+    setTimeout(() => {
+      if (isAnimating) finalizeClose();
+    }, animDuration + 50);
+  }
+
+  startBtn.addEventListener('click', openDemo);
+  closeBtn.addEventListener('click', closeDemo);
+  backdrop.addEventListener('click', closeDemo);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && isFullscreen) closeDemo();
+  });
+
+  window.addEventListener('resize', () => {
+    if (!isFullscreen || isAnimating) return;
+    const target = getFullscreenTarget();
+    mockup.style.transition = 'none';
+    mockup.style.top = target.top + 'px';
+    mockup.style.left = target.left + 'px';
+    mockup.style.width = target.width + 'px';
+    mockup.style.height = target.height + 'px';
+  });
+}
 
 function initFeaturedVideo() {
   const video = document.getElementById('featured-motion-video');
