@@ -375,7 +375,7 @@ function initGlobalElements() {
       <div class="trans-motif w-full m-0 p-0"></div>
       <nav class="grid grid-cols-2 items-center w-full px-6 md:px-12 py-3 relative">
         <div class="flex items-center font-extrabold text-xl tracking-tight text-pink-700 h-full">
-          <a href="./" class="text-pink-700 hover:text-pink-500" style="text-decoration: none;">LILY MCKAY</a>
+          <a href="./" class="text-pink-700 hover:text-pink-500" style="text-decoration: none;"><img>icon.png</img></a>
         </div>
         <div class="flex justify-end items-center h-full w-full">
           <div class="hidden md:flex gap-8 items-center font-bold text-[13px] tracking-widest text-gray-800">
