@@ -390,9 +390,8 @@ function initGlobalElements() {
                 <div class="w-64 bg-white border border-gray-100 rounded-xl shadow-xl py-2">
                   <a href="micro-learning.html" class="block px-4 py-2 text-[11px] ${dropdownCoachClass} transition uppercase tracking-wider" style="text-decoration: none;">Acme Flux AI Coach</a>
                   <a href="https://mslilymckay.github.io/competency-wheel/" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 text-[11px] ${dropdownWheelClass} transition uppercase tracking-wider" style="text-decoration: none;">Competency Explorer <i class="fas fa-arrow-up-right-from-square text-[9px] ml-1 opacity-60"></i></a>
-                  <a href="news-case-study.html" class="block px-4 py-2 text-[11px] ${dropdownNewsClass} transition uppercase tracking-wider" style="text-decoration: none;">Newsfeed Workflow</a>
+                  <a href="micro-simulation-demo.html" class="block px-4 py-2 text-[11px] ${dropdownSimClass} transition uppercase tracking-wider" style="text-decoration: none;">Software Simulation</a>
                   <a href="the-stacks-demo.html" class="block px-4 py-2 text-[11px] ${dropdownStacksClass} transition uppercase tracking-wider" style="text-decoration: none;">The Stacks</a>
-                  <a href="micro-simulation-demo.html" class="block px-4 py-2 text-[11px] ${dropdownSimClass} transition uppercase tracking-wider" style="text-decoration: none;">Rapid Simulation Demo</a>
                 </div>
               </div>
             </div>
@@ -415,9 +414,8 @@ function initGlobalElements() {
             <div class="pl-4 space-y-2 border-l-2 ${isHome ? 'border-pink-100' : 'border-pink-300'}">
               <a href="micro-learning.html" onclick="toggleMenu()" class="block w-full ${mobileCoachClass} text-base tracking-widest uppercase" style="text-decoration: none;">Acme Flux AI Coach</a>
               <a href="https://mslilymckay.github.io/competency-wheel/" target="_blank" rel="noopener noreferrer" onclick="toggleMenu()" class="block w-full ${mobileWheelClass} text-base tracking-widest uppercase" style="text-decoration: none;">Competency Explorer</a>
-              <a href="news-case-study.html" onclick="toggleMenu()" class="block w-full ${mobileNewsClass} text-base tracking-widest uppercase" style="text-decoration: none;">Newsfeed Workflow</a>
+              <a href="micro-simulation-demo.html" onclick="toggleMenu()" class="block w-full ${mobileSimClass} text-base tracking-widest uppercase" style="text-decoration: none;">Software Simulation</a>
               <a href="the-stacks-demo.html" onclick="toggleMenu()" class="block w-full ${mobileStacksClass} text-base tracking-widest uppercase" style="text-decoration: none;">The Stacks</a>
-              <a href="micro-simulation-demo.html" onclick="toggleMenu()" class="block w-full ${mobileSimClass} text-base tracking-widest uppercase" style="text-decoration: none;">Rapid Simulation Demo</a>
             </div>
           </div>
 
